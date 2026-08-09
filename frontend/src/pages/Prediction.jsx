@@ -224,6 +224,20 @@ const Prediction = () => {
         </div>
 
         {/* Dynamic Model Training console (5 cols) */}
+                  {!isPremium && (
+            <div className="absolute inset-0 bg-darkcard/80 backdrop-blur-md z-30 flex flex-col items-center justify-center text-center p-6 select-none border border-[#2A3035]">
+              <div className="bg-gradient-to-tr from-neoncyan to-neonpurple w-12 h-12 rounded-xl flex items-center justify-center font-bold text-darkbg text-2xl shadow-xl shadow-neoncyan/15 mb-4">
+                <Lock size={20} className="text-darkbg" />
+              </div>
+              <h3 className="font-extrabold text-sm text-white uppercase tracking-wider">Premium Forecast Access Required</h3>
+              <p className="text-slate-400 text-xs mt-2 max-w-sm font-light leading-relaxed">
+                TensorFlow sequential projections and buy/sell trend confidence scores are restricted to Pro Trader license plans.
+              </p>
+              <span className="text-[10px] text-neoncyan bg-[#00F2FE]/5 border border-[#00F2FE]/20 px-3 py-1 mt-4 rounded font-bold font-mono">
+                UPGRADE YOUR PLAN IN WALLET TAB
+              </span>
+            </div>
+          )}
         <div className="lg:col-span-5 glass-panel p-6 flex flex-col justify-between min-h-[380px]">
           <div>
             <h4 className="font-bold text-xs text-white uppercase tracking-wider pb-3 border-b border-darkborder mb-4 flex items-center justify-between">

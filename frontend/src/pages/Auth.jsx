@@ -160,7 +160,7 @@ const Auth = ({ setCurrentPage }) => {
                 placeholder="••••••••••••"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
-                className="w-full bg-zinc-900 border border-darkborder focus:border-neoncyan text-xs text-white rounded-lg pl-10 pr-4 py-3 outline-none transition-colors"
+                className="w-full bg-zinc-900 bo  rder border-darkborder focus:border-neoncyan text-xs text-white rounded-lg pl-10 pr-4 py-3 outline-none transition-colors"
               />
             </div>
           </div>
@@ -185,7 +185,7 @@ const Auth = ({ setCurrentPage }) => {
         <button
           onClick={handleWeb3Login}
           disabled={loading}
-          className="w-full bg-zinc-900 hover:bg-zinc-800 text-slate-200 border border-darkborder hover:border-neoncyan/30 text-xs font-bold py-3.5 rounded-lg flex items-center justify-center gap-3 transition-colors disabled:opacity-50"
+          className="w-full bg-zin `c-900 hover:bg-zinc-800 text-slate-200 border border-darkborder hover:border-neoncyan/30 text-xs font-bold py-3.5 rounded-lg flex items-center justify-center gap-3 transition-colors disabled:opacity-50"
         >
           <Wallet size={16} className="text-neoncyan" />
           <span>MetaMask Sign-In</span>
